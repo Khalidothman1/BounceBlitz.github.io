@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Privacy Policy for Bounce Blitz — a neon brick breaker mobile game by Khalid."/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:title" content="Privacy Policy — Bounce Blitz"/>
+<meta property="og:description" content="Learn how Bounce Blitz handles your data. We collect nothing personal — only local game saves and AdMob ad data."/>
+<meta property="og:type" content="website"/>
+<meta name="theme-color" content="#02000a"/>
+<title>Privacy Policy — Bounce Blitz</title>
+<style>
+  /* ── SELF-HOSTED FONT FALLBACKS (no external CDN needed) ── */
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=DM+Sans:wght@300;400;500&display=swap');
+</style>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy — Bounce Blitz</title>
+
+<style>
+  :root {
+    --bg:        #02000a;
+    --bg2:       #06001a;
+    --cyan:      #00ffea;
+    --cyan-dim:  #00b8a9;
+    --pink:      #ff3cac;
+    --yellow:    #faee00;
+    --purple:    #a855f7;
+    --green:     #22ff66;
+    --orange:    #ff8800;
+    --text:      #d0eee8;
+    --text-dim:  #607a74;
+    --border:    rgba(0,255,234,0.15);
+    --card-bg:   rgba(0,255,234,0.03);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 300;
+    line-height: 1.75;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* animated grid background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,255,234,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,255,234,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+    z-index: 0;
+    animation: gridShift 20s linear infinite;
+  }
+
+  @keyframes gridShift {
+    0%   { background-position: 0 0; }
+    100% { background-position: 60px 60px; }
+  }
+
+  /* scanline overlay */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.08) 2px,
+      rgba(0,0,0,0.08) 4px
+    );
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    padding: 64px 0 48px;
+    text-align: center;
+    position: relative;
+  }
+
+  .logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .logo-ball {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff 0%, #b8fff8 25%, #00e8d8 60%, #003a48 100%);
+    box-shadow: 0 0 20px rgba(0,255,234,0.6), 0 0 60px rgba(0,255,234,0.2);
+    flex-shrink: 0;
+    animation: ballPulse 3s ease-in-out infinite;
+  }
+
+  @keyframes ballPulse {
+    0%, 100% { box-shadow: 0 0 20px rgba(0,255,234,0.6), 0 0 60px rgba(0,255,234,0.2); }
+    50%       { box-shadow: 0 0 30px rgba(0,255,234,0.9), 0 0 90px rgba(0,255,234,0.35); }
+  }
+
+  h1 {
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-weight: 900;
+    font-size: clamp(28px, 6vw, 52px);
+    letter-spacing: 0.04em;
+    line-height: 1;
+  }
+
+  h1 .bounce { color: #fff; }
+  h1 .blitz  { color: var(--cyan); text-shadow: 0 0 20px rgba(0,255,234,0.7); }
+
+  .header-sub {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 13px;
+    color: var(--text-dim);
+    letter-spacing: 0.15em;
+    margin-top: 10px;
+  }
+
+  .header-sub span {
+    color: var(--cyan-dim);
+  }
+
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cyan), var(--pink), var(--cyan), transparent);
+    margin: 32px 0;
+    opacity: 0.5;
+  }
+
+  /* ── SECTION ── */
+  section {
+    margin-bottom: 48px;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .section-num {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    color: var(--cyan);
+    background: rgba(0,255,234,0.08);
+    border: 1px solid rgba(0,255,234,0.3);
+    border-radius: 4px;
+    padding: 3px 8px;
+    letter-spacing: 0.1em;
+    flex-shrink: 0;
+  }
+
+  h2 {
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-weight: 700;
+    font-size: clamp(14px, 3vw, 18px);
+    letter-spacing: 0.06em;
+    color: #fff;
+  }
+
+  h3 {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--cyan-dim);
+    margin: 24px 0 12px;
+    text-transform: uppercase;
+  }
+
+  p {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+
+  /* ── CARDS ── */
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s, background 0.3s;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px; height: 100%;
+    border-radius: 10px 0 0 10px;
+  }
+
+  .card:hover {
+    border-color: rgba(0,255,234,0.35);
+    background: rgba(0,255,234,0.055);
+  }
+
+  .card.cyan::before   { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+  .card.pink::before   { background: var(--pink); box-shadow: 0 0 8px var(--pink); }
+  .card.yellow::before { background: var(--yellow); box-shadow: 0 0 8px var(--yellow); }
+  .card.purple::before { background: var(--purple); box-shadow: 0 0 8px var(--purple); }
+  .card.green::before  { background: var(--green); box-shadow: 0 0 8px var(--green); }
+  .card.orange::before { background: var(--orange); box-shadow: 0 0 8px var(--orange); }
+
+  /* ── LISTS ── */
+  .list-no, .list-yes {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .list-no li, .list-yes li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  .list-no li::before {
+    content: '✗';
+    color: var(--pink);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+    text-shadow: 0 0 8px var(--pink);
+  }
+
+  .list-yes li::before {
+    content: '✓';
+    color: var(--cyan);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+    text-shadow: 0 0 8px var(--cyan);
+  }
+
+  .list-bullet {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .list-bullet li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  .list-bullet li::before {
+    content: '▸';
+    color: var(--cyan-dim);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* ── AD TYPE GRID ── */
+  .ad-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+  }
+
+  .ad-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    background: rgba(255,255,255,0.02);
+    transition: transform 0.2s, border-color 0.2s;
+  }
+
+  .ad-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0,255,234,0.4);
+  }
+
+  .ad-card .ad-icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .ad-card .ad-name {
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cyan);
+    letter-spacing: 0.08em;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .ad-card .ad-desc {
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+
+  /* ── THIRD PARTY TABLE ── */
+  .service-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  .service-table th {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--cyan-dim);
+    text-transform: uppercase;
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .service-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid rgba(0,255,234,0.06);
+    color: var(--text);
+    vertical-align: top;
+  }
+
+  .service-table tr:last-child td { border-bottom: none; }
+
+  .service-table td a {
+    color: var(--cyan);
+    text-decoration: none;
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 12px;
+  }
+
+  .service-table td a:hover {
+    text-shadow: 0 0 8px var(--cyan);
+  }
+
+  /* ── RIGHTS GRID ── */
+  .rights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+  }
+
+  .rights-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    background: rgba(255,255,255,0.015);
+  }
+
+  .rights-card .rights-label {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--yellow);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .rights-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .rights-card ul li {
+    font-size: 13px;
+    color: var(--text);
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .rights-card ul li::before {
+    content: '→';
+    color: var(--yellow);
+    flex-shrink: 0;
+    font-size: 12px;
+    margin-top: 2px;
+  }
+
+  /* ── OPT OUT STEPS ── */
+  .optout-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  @media (max-width: 500px) {
+    .optout-grid { grid-template-columns: 1fr; }
+  }
+
+  .optout-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    background: rgba(255,255,255,0.015);
+  }
+
+  .optout-card .os-label {
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+
+  .optout-card.android .os-label { color: var(--green); }
+  .optout-card.ios .os-label     { color: var(--text-dim); }
+
+  .path-steps {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+  }
+
+  .path-step {
+    background: rgba(255,255,255,0.06);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    color: var(--text);
+  }
+
+  .path-arrow { color: var(--text-dim); font-size: 10px; }
+
+  /* ── LOCAL DATA ITEMS ── */
+  .data-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(0,255,234,0.25);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 12px;
+    color: var(--cyan-dim);
+    background: rgba(0,255,234,0.05);
+  }
+
+  .chip::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 6px var(--cyan);
+    flex-shrink: 0;
+  }
+
+  /* ── CONTACT BLOCK ── */
+  .contact-block {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    background: rgba(0,255,234,0.03);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .contact-block .contact-label {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.12em;
+    margin-bottom: 6px;
+  }
+
+  .contact-block .dev-name {
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+
+  .contact-block .email {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 14px;
+    color: var(--cyan);
+    text-decoration: none;
+  }
+
+  .contact-block .email:hover {
+    text-shadow: 0 0 10px var(--cyan);
+  }
+
+  .contact-block .response-badge {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    color: var(--green);
+    border: 1px solid rgba(34,255,102,0.3);
+    border-radius: 20px;
+    padding: 6px 16px;
+    background: rgba(34,255,102,0.06);
+    white-space: nowrap;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 40px 0 20px;
+    border-top: 1px solid var(--border);
+    position: relative;
+  }
+
+  footer .footer-logo {
+    font-family: 'Orbitron', 'Courier New', monospace;
+    font-weight: 900;
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  footer .footer-logo .b { color: #fff; }
+  footer .footer-logo .z { color: var(--cyan); }
+
+  footer p {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.1em;
+  }
+
+  /* ── TOC ── */
+  .toc {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    background: rgba(0,255,234,0.02);
+    margin-bottom: 48px;
+  }
+
+  .toc-title {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: var(--cyan-dim);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .toc-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 8px;
+    list-style: none;
+  }
+
+  .toc-list li a {
+    font-size: 13px;
+    color: var(--text-dim);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+  }
+
+  .toc-list li a:hover { color: var(--cyan); }
+
+  .toc-list li a .toc-num {
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    font-size: 10px;
+    color: rgba(0,255,234,0.4);
+    min-width: 24px;
+  }
+
+  /* ── CONSENT BLOCK ── */
+  .consent-block {
+    border: 1px solid rgba(0,255,234,0.3);
+    border-radius: 10px;
+    padding: 24px;
+    background: rgba(0,255,234,0.04);
+  }
+
+  .consent-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0,255,234,0.07);
+    font-size: 14px;
+  }
+
+  .consent-item:last-child { border-bottom: none; }
+
+  .consent-check {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--cyan);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    box-shadow: 0 0 8px rgba(0,255,234,0.3);
+  }
+
+  .consent-check::after {
+    content: '✓';
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  /* stagger animation for sections */
+  section:nth-child(1)  { animation-delay: 0.05s; }
+  section:nth-child(2)  { animation-delay: 0.10s; }
+  section:nth-child(3)  { animation-delay: 0.15s; }
+  section:nth-child(4)  { animation-delay: 0.20s; }
+  section:nth-child(5)  { animation-delay: 0.25s; }
+  section:nth-child(6)  { animation-delay: 0.30s; }
+  section:nth-child(7)  { animation-delay: 0.35s; }
+  section:nth-child(8)  { animation-delay: 0.40s; }
+  section:nth-child(9)  { animation-delay: 0.45s; }
+  section:nth-child(10) { animation-delay: 0.50s; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-row">
+      <div class="logo-ball"></div>
+      <h1><span class="bounce">BOUNCE</span> <span class="blitz">BLITZ</span></h1>
+      <div class="logo-ball"></div>
+    </div>
+    <p class="header-sub">PRIVACY POLICY &nbsp;·&nbsp; <span>LAST UPDATED: JANUARY 15, 2025</span></p>
+    <div class="divider"></div>
+  </header>
+
+  <!-- TABLE OF CONTENTS -->
+  <nav class="toc">
+    <p class="toc-title">// Contents</p>
+    <ul class="toc-list">
+      <li><a href="#s1"><span class="toc-num">01</span> Information We Collect</a></li>
+      <li><a href="#s2"><span class="toc-num">02</span> How We Use Information</a></li>
+      <li><a href="#s3"><span class="toc-num">03</span> Advertising</a></li>
+      <li><a href="#s4"><span class="toc-num">04</span> Data Storage &amp; Security</a></li>
+      <li><a href="#s5"><span class="toc-num">05</span> Third-Party Services</a></li>
+      <li><a href="#s6"><span class="toc-num">06</span> Children's Privacy</a></li>
+      <li><a href="#s7"><span class="toc-num">07</span> Your Privacy Rights</a></li>
+      <li><a href="#s8"><span class="toc-num">08</span> Changes to This Policy</a></li>
+      <li><a href="#s9"><span class="toc-num">09</span> Contact</a></li>
+      <li><a href="#s10"><span class="toc-num">10</span> Consent</a></li>
+    </ul>
+  </nav>
+
+  <!-- INTRO -->
+  <section>
+    <div class="card cyan">
+      <p>Bounce Blitz ("the App") is a mobile brick-breaker game developed by <strong>Khalid</strong> ("we", "us", "our"). This Privacy Policy describes how we handle information when you download and play Bounce Blitz on your mobile device.</p>
+      <p style="margin-bottom:0">By using Bounce Blitz, you agree to this Privacy Policy.</p>
+    </div>
+  </section>
+
+  <!-- S1 -->
+  <section id="s1">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>Information We Collect</h2>
+    </div>
+
+    <h3>1.1 — Information We Do NOT Collect</h3>
+    <div class="card pink">
+      <ul class="list-no">
+        <li>Your name</li>
+        <li>Your email address</li>
+        <li>Your phone number</li>
+        <li>Your location or GPS data</li>
+        <li>Your contacts</li>
+        <li>Your photos or files</li>
+        <li>Any personal identification information</li>
+      </ul>
+    </div>
+
+    <h3>1.2 — Data Stored Locally on Your Device</h3>
+    <div class="card cyan">
+      <p style="font-size:13px; color:var(--text-dim); margin-bottom:14px;">The following game data is saved <strong style="color:var(--cyan)">only on your device</strong> and never leaves it:</p>
+      <div class="data-chips">
+        <span class="chip">High Score</span>
+        <span class="chip">Coin Balance</span>
+        <span class="chip">Unlocked Ball Types</span>
+        <span class="chip">Selected Ball Type</span>
+        <span class="chip">Saved Game Progress</span>
+      </div>
+      <ul class="list-yes" style="margin-top:16px;">
+        <li>Never sent to any server</li>
+        <li>Never shared with anyone</li>
+        <li>Deleted when you uninstall the app</li>
+      </ul>
+    </div>
+
+    <h3>1.3 — Data Collected by Google AdMob</h3>
+    <div class="card orange">
+      <p style="font-size:13px; color:var(--text-dim); margin-bottom:12px;">AdMob may automatically collect:</p>
+      <ul class="list-bullet">
+        <li>Device advertising ID</li>
+        <li>Device type and model</li>
+        <li>Operating system version</li>
+        <li>Approximate location (from IP address)</li>
+        <li>App usage and interaction data</li>
+        <li>Ad performance data</li>
+      </ul>
+      <p style="margin-top:14px; font-size:13px; color:var(--text-dim); margin-bottom:0">This data is collected and processed by <strong style="color:var(--orange)">Google</strong>, not by us.</p>
+    </div>
+  </section>
+
+  <!-- S2 -->
+  <section id="s2">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2>How We Use Information</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+      <div class="card cyan">
+        <h3 style="margin-top:0; margin-bottom:12px;">We Use Data To</h3>
+        <ul class="list-yes">
+          <li>Display advertisements via Google AdMob</li>
+          <li>Keep your game progress saved locally</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h3 style="margin-top:0; margin-bottom:12px;">We Do NOT</h3>
+        <ul class="list-no">
+          <li>Sell your data</li>
+          <li>Share data with third parties</li>
+          <li>Use data for marketing</li>
+          <li>Track you across other apps</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 -->
+  <section id="s3">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2>Advertising</h2>
+    </div>
+    <p style="font-size:14px; color:var(--text-dim); margin-bottom:16px;">Bounce Blitz contains the following ad types, all served by <strong style="color:#fff">Google AdMob</strong>:</p>
+
+    <div class="ad-grid">
+      <div class="ad-card">
+        <span class="ad-icon">📢</span>
+        <span class="ad-name">Banner Ads</span>
+        <span class="ad-desc">Displayed on menu and shop screens</span>
+      </div>
+      <div class="ad-card">
+        <span class="ad-icon">⚡</span>
+        <span class="ad-name">Interstitial Ads</span>
+        <span class="ad-desc">Displayed between game sessions</span>
+      </div>
+      <div class="ad-card">
+        <span class="ad-icon">🎁</span>
+        <span class="ad-name">Rewarded Ads</span>
+        <span class="ad-desc">Optional — watch to earn in-game coins</span>
+      </div>
+    </div>
+
+    <h3>3.1 — How to Opt Out of Personalized Ads</h3>
+    <div class="optout-grid">
+      <div class="optout-card android">
+        <p class="os-label">⟩ Android</p>
+        <div class="path-steps">
+          <span class="path-step">Settings</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Google</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Ads</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Opt out of Ads Personalization</span>
+        </div>
+      </div>
+      <div class="optout-card ios">
+        <p class="os-label">⟩ iOS</p>
+        <div class="path-steps">
+          <span class="path-step">Settings</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Privacy &amp; Security</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Tracking</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Disable Bounce Blitz</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:14px; display:flex; gap:12px; flex-wrap:wrap;">
+      <a href="https://policies.google.com/privacy" target="_blank" style="font-family:'Share Tech Mono',monospace; font-size:12px; color:var(--cyan); text-decoration:none; border:1px solid rgba(0,255,234,0.25); border-radius:6px; padding:6px 14px;">↗ AdMob Privacy Policy</a>
+      <a href="https://support.google.com/admob/answer/6128543" target="_blank" style="font-family:'Share Tech Mono',monospace; font-size:12px; color:var(--cyan); text-decoration:none; border:1px solid rgba(0,255,234,0.25); border-radius:6px; padding:6px 14px;">↗ AdMob Data Usage</a>
+    </div>
+  </section>
+
+  <!-- S4 -->
+  <section id="s4">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2>Data Storage &amp; Security</h2>
+    </div>
+    <div class="card green">
+      <h3 style="margin-top:0; margin-bottom:10px; color:var(--green);">4.1 — Local Storage Only</h3>
+      <p style="font-size:14px; margin-bottom:12px;">All game data is stored locally using <strong style="color:var(--green)">SharedPreferences</strong>.</p>
+      <ul class="list-yes">
+        <li>We operate NO servers</li>
+        <li>We store NO data externally</li>
+        <li>We have NO user accounts or databases</li>
+      </ul>
+    </div>
+    <div class="card cyan">
+      <h3 style="margin-top:0; margin-bottom:10px;">4.2 — Security</h3>
+      <ul class="list-yes">
+        <li>All ad communications use HTTPS encryption</li>
+        <li>No payment information is ever collected</li>
+        <li>No sensitive personal data is processed</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- S5 -->
+  <section id="s5">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2>Third-Party Services</h2>
+    </div>
+    <div class="card cyan" style="padding:0; overflow:hidden;">
+      <table class="service-table">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Purpose</th>
+            <th>Privacy Policy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong style="color:#fff">Google AdMob</strong></td>
+            <td>Advertising</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td><strong style="color:#fff">Google Play</strong></td>
+            <td>Distribution</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px; color:var(--text-dim); margin-top:12px;">We are not responsible for the privacy practices of these third-party services.</p>
+  </section>
+
+  <!-- S6 -->
+  <section id="s6">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <h2>Children's Privacy</h2>
+    </div>
+    <div class="card purple">
+      <p style="font-size:14px; margin-bottom:14px;">Bounce Blitz is suitable for all ages. We do <strong style="color:#fff">NOT</strong> knowingly collect personal data from children under 13.</p>
+      <ul class="list-no">
+        <li>Target advertising specifically at children</li>
+        <li>Collect personal information from children</li>
+        <li>Share children's data with any party</li>
+      </ul>
+      <p style="font-size:13px; color:var(--text-dim); margin-top:14px; margin-bottom:0;">This app complies with <strong style="color:var(--purple)">COPPA</strong> and <strong style="color:var(--purple)">GDPR</strong> children's provisions. If you believe your child has provided personal information, contact us for immediate deletion.</p>
+    </div>
+  </section>
+
+  <!-- S7 -->
+  <section id="s7">
+    <div class="section-header">
+      <span class="section-num">07</span>
+      <h2>Your Privacy Rights</h2>
+    </div>
+    <div class="rights-grid">
+      <div class="rights-card">
+        <span class="rights-label">All Users</span>
+        <ul>
+          <li>Delete all local data by uninstalling</li>
+          <li>Opt out of personalized ads</li>
+          <li>Contact us with privacy concerns</li>
+        </ul>
+      </div>
+      <div class="rights-card">
+        <span class="rights-label" style="color:var(--cyan)">EU — GDPR</span>
+        <ul>
+          <li>Access data held (Article 15)</li>
+          <li>Request deletion (Article 17)</li>
+          <li>Object to processing (Article 21)</li>
+          <li>Lodge supervisory complaint</li>
+        </ul>
+      </div>
+      <div class="rights-card">
+        <span class="rights-label" style="color:var(--purple)">California — CCPA</span>
+        <ul>
+          <li>Know what data is collected</li>
+          <li>Request deletion of data</li>
+          <li>Opt out of data sale (we do NOT sell)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- S8 -->
+  <section id="s8">
+    <div class="section-header">
+      <span class="section-num">08</span>
+      <h2>Changes to This Policy</h2>
+    </div>
+    <div class="card cyan">
+      <ul class="list-bullet">
+        <li>The "Last Updated" date will change when we update this policy</li>
+        <li>Major changes will be noted in app update notes</li>
+        <li>Continued use after changes means you accept the updated policy</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- S9 -->
+  <section id="s9">
+    <div class="section-header">
+      <span class="section-num">09</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-block">
+      <div>
+        <p class="contact-label">DEVELOPER</p>
+        <p class="dev-name">Khalid</p>
+        <a href="mailto:khalidothman2002@gmail.com" class="email">khalidothman2002@gmail.com</a>
+      </div>
+      <span class="response-badge">⚡ Responds within 48 hours</span>
+    </div>
+  </section>
+
+  <!-- S10 -->
+  <section id="s10">
+    <div class="section-header">
+      <span class="section-num">10</span>
+      <h2>Consent</h2>
+    </div>
+    <div class="consent-block">
+      <p style="font-size:13px; color:var(--text-dim); margin-bottom:16px;">By downloading and playing Bounce Blitz, you consent to:</p>
+      <div class="consent-item">
+        <div class="consent-check"></div>
+        <span>This Privacy Policy</span>
+      </div>
+      <div class="consent-item">
+        <div class="consent-check"></div>
+        <span>Google AdMob collecting ad-related data</span>
+      </div>
+      <div class="consent-item" style="border-bottom:none">
+        <div class="consent-check"></div>
+        <span>Local storage of game progress on your device</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <span class="b">BOUNCE</span> <span class="z">BLITZ</span>
+    </div>
+    <p>© 2025 KHALID · ALL RIGHTS RESERVED</p>
+    <p style="margin-top:6px;">BOUNCE BLITZ IS AN INDEPENDENT MOBILE GAME</p>
+  </footer>
+
+</div>
+</body>
+</html>
